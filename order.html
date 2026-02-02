@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place an Order - Crochet Creations</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        :root {
+            --primary-theme: #a53974;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            color: var(--primary-theme);
+            padding: 10px 20px;
+            text-align: center;
+        }
+
+        nav {
+            margin: 10px 0;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: var(--primary-theme);
+            text-decoration: none;
+        }
+
+        main {
+            padding: 20px;
+
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color:var(--primary-theme);
+            color: white;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            margin-top: 10px;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        form button {
+            background-color:var(--primary-theme);
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Crochet By U&A</h1>
+        <nav>
+            <a href="index2.html">Home</a> |
+            <a href="product.html">Products</a> |
+            <a href="order.html">Place an Order</a> |
+            <a href="contact.html">Contact</a> |
+        </nav>
+    </header>
+
+    <main>
+        <h2>Place an Order</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="product">Select Product:</label>
+            <select id="product" name="product" required>
+                <option value="blanket">Crochet Mikasa Scarf - $1000</option>
+                <option value="hat">Crochet Tote Bag - PKR1000</option>
+                <option value="bag">Crochet Keychain - PKR250</option>
+                <option value="bag">Crochet Bucket - PKR700</option>
+            </select>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="1" required>
+
+            <label for="message">Additional Message:</label>
+            <textarea id="message" name="message" rows="4"
+                placeholder="Any specific requests or customization..."></textarea>
+
+            <button type="submit">Submit Order</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Crochet By U&A. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
